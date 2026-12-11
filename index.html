@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Большие гонки Урала — тимбилдинг и аренда аттракционов в Екатеринбурге</title>
+<meta name="description" content="Организация корпоративных мероприятий в формате тимбилдинга с 2000 года. Более 50 надувных и командных аттракционов в аренду в Екатеринбурге.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+/* ВАРИАНТ 2 — «Яркий праздник»: светлый, сочные цвета надувных аттракционов, «игровые» кнопки */
+:root{--bg:#fff8ec;--surface:#fff;--text:#1d1a2f;--muted:#615c72;--line:#eadfcc;--accent:#ff4b3e;--accent-ink:#fff;--accent2:#ffc933;
+  --blue:#2d6cff;--green:#1fb36a;--yellow:#ffc933;--red:#ff4b3e;
+  --radius:24px;--radius-sm:18px;--radius-lg:32px;--font-h:Rubik,Nunito,sans-serif;--font-b:Nunito,system-ui,sans-serif;--bar-bg:#1d1a2f;--hover:#fff3dc}
+h1,h2{font-weight:800}
+.h2{font-weight:800}
+.eyebrow{color:var(--blue);background:#e5edff;padding:6px 14px;border-radius:999px}
+/* header */
+.top{background:rgba(255,248,236,.85);backdrop-filter:blur(14px)}
+.top.solid{box-shadow:0 2px 0 var(--text)}
+.logo-mark{background:var(--yellow);border:2.5px solid var(--text);border-radius:14px;box-shadow:3px 3px 0 var(--text);color:var(--text)}
+.logo-text b{font-weight:800;font-size:20px}
+.logo-text small{color:var(--red);opacity:1}
+/* кнопки меню: объёмные «игровые» кнопки разных цветов */
+.nav{gap:8px}
+.nav a{padding:9px 15px;border-radius:14px;border:2px solid var(--text);background:#fff;box-shadow:0 4px 0 var(--text);transform:translateY(-2px)}
+.nav a:hover{transform:translateY(-4px);box-shadow:0 6px 0 var(--text)}
+.nav a:active{transform:translateY(2px);box-shadow:0 0 0 var(--text)}
+.nav a:nth-child(1).active,.nav a:nth-child(1):hover{background:var(--yellow)}
+.nav a:nth-child(2).active,.nav a:nth-child(2):hover{background:#9ee7c1}
+.nav a:nth-child(4).active,.nav a:nth-child(4):hover{background:#b9ccff}
+.nav a:nth-child(5).active,.nav a:nth-child(5):hover{background:#ffc2bd}
+.nav a.nav-works{background:var(--red);color:#fff}
+.nav a.nav-works:hover{background:#ff6357}
+.btn{border:2px solid var(--text);box-shadow:0 4px 0 var(--text);border-radius:16px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--text)}
+.btn:active{transform:translateY(3px);box-shadow:0 0 0 var(--text)}
+.btn-plain{border:0;box-shadow:none}
+.top-call{padding:10px 16px;font-size:15px}
+.burger{background:var(--yellow);border:2px solid var(--text);box-shadow:0 3px 0 var(--text)}
+.mnav{background:var(--bg)}
+.mnav a.m-link{border:2px solid var(--text);box-shadow:0 4px 0 var(--text);background:#fff;font-size:22px}
+.mnav a.m-link.nav-works{background:var(--red);color:#fff}
+.mnav a.m-link.active{background:var(--yellow)}
+/* hero */
+.hero{background:radial-gradient(circle at 12% 30%,#ffe39a 0,transparent 38%),radial-gradient(circle at 40% 95%,#ffd0cb 0,transparent 30%)}
+.hero .tag{background:#fff;border:2px solid var(--text);border-radius:999px;padding:6px 14px;box-shadow:3px 3px 0 var(--text)}
+.hero h1{font-weight:900;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--red);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--yellow);z-index:-1;border-radius:6px}
+.hero .sub{color:var(--muted)}
+.btn-ghost{background:#fff;color:var(--text)}
+.hero-media{border:3px solid var(--text);border-radius:36px;box-shadow:12px 12px 0 var(--blue);transform:rotate(2deg)}
+.stat{background:#fff;border:2px solid var(--text);border-radius:18px;padding:14px 16px}
+.stat:nth-child(1) b{color:var(--red)}.stat:nth-child(2) b{color:var(--blue)}.stat:nth-child(3) b{color:var(--green)}
+.stat span{color:var(--muted)}
+.dots{color:var(--text)}
+/* блоки */
+.about-pics img{border:3px solid var(--text);box-shadow:8px 8px 0 var(--yellow)}
+.about-pics img:nth-child(2){box-shadow:8px 8px 0 var(--red)}
+.feature{background:#fff;border:2px solid var(--text)}
+.offers{background:var(--yellow);border:3px solid var(--text);box-shadow:10px 10px 0 var(--text)}
+.offers .eyebrow{background:#fff;color:var(--text)}
+.offers .lead{color:#4a4256}
+.offer{background:#fff;border:2px solid var(--text)}
+.offer:nth-child(1) b{color:var(--blue)}.offer:nth-child(2) b{color:var(--green)}.offer:nth-child(3) b{color:var(--red)}
+.chip{border:2px solid var(--text)}
+.search input{border:2px solid var(--text)}
+.card{border:2px solid var(--text);box-shadow:6px 6px 0 var(--text)}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--text)}
+.card-img{border-bottom:2px solid var(--text)}
+.card h3{font-weight:800}
+.add{border:2px solid var(--text);background:var(--yellow)}
+.pt-wrap{border:2px solid var(--text);box-shadow:8px 8px 0 var(--text)}
+th{background:var(--yellow);color:var(--text)}
+tbody tr:nth-child(even){background:#fffcf5}
+.pt-note{background:#fff3dc}
+.v-card{border:3px solid var(--text);box-shadow:6px 6px 0 var(--text)}
+.v-card:nth-child(3n+2){box-shadow:6px 6px 0 var(--red)}
+.v-card:nth-child(3n){box-shadow:6px 6px 0 var(--blue)}
+.v-play{background:var(--yellow);border:2px solid var(--text)}
+.g-item{border:2px solid var(--text);border-radius:18px}
+.btn-outline{background:#fff;color:var(--text)}
+.client{border:2px solid var(--text)}
+.contact-card{background:var(--blue);color:#fff;border:3px solid var(--text);box-shadow:10px 10px 0 var(--text)}
+.map{border:3px solid var(--text)}
+footer{background:var(--text);color:rgba(255,255,255,.75)}
+.modal,.drawer{border:3px solid var(--text)}
+
+  #clients{display:none!important}
+
+</style>
+</head>
+<body data-hero="slides" class="t2">
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#home" class="logo" aria-label="Большие гонки Урала — на главную">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15c3.6 0 6-3 6-6.5S15.3 2 12 2 6 5 6 8.5 8.4 15 12 15z"/><path d="m11 15-1 2h4l-1-2"/><path d="M12 17c0 2-2 2.5-2 5"/></svg></span>
+      <span class="logo-text"><b>Большие гонки Урала</b><small>тимбилдинг</small></span>
+    </a>
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#catalog">Аттракционы</a>
+      <a href="#prices">Прайс-лист</a>
+      <a href="#works" class="nav-works"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>Наши примеры работ</a>
+      <a href="#gallery">Фотогалерея</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn btn-accent top-call" href="tel:+79126080112"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="t">+7 912 608-01-12</span></a>
+    <button class="burger" aria-label="Меню" onclick="toggleMenu(true)"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <button class="x" onclick="toggleMenu(false)" aria-label="Закрыть">×</button>
+  <a class="m-link" href="#catalog" onclick="toggleMenu(false)">Аттракционы</a>
+  <a class="m-link" href="#prices" onclick="toggleMenu(false)">Прайс-лист</a>
+  <a class="m-link nav-works" href="#works" onclick="toggleMenu(false)">Наши примеры работ</a>
+  <a class="m-link" href="#gallery" onclick="toggleMenu(false)">Фотогалерея</a>
+  <a class="m-link" href="#contacts" onclick="toggleMenu(false)">Контакты</a>
+  <div class="m-msg"><a class="btn btn-max" href="https://max.ru/u/f9LHodD0cOLS2gYkH8U6w0tC4WDdxBLOMem2HwJVyh3DFEeLkC_2qHB4Olc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>MAX</a><a class="btn btn-tg" href="https://t.me/eventekb24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>Telegram</a></div>
+  <a class="btn btn-accent" href="tel:+79126080112">Позвонить: +7 912 608-01-12</a>
+</div>
+
+<section class="hero hero-split" id="home">
+  <div class="hero-media"><div class="hero-slides" id="slides"></div></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="tag">Организация корпоративных мероприятий в формате тимбилдинга</span>
+      <h1>Большие гонки <em>Урала</em></h1>
+      <p class="sub">Командные соревнования на надувных аттракционах: забавные конкурсы, свежий воздух, шутки и отличное музыкальное сопровождение — на протяжении всего праздника.</p>
+      <div class="hero-cta">
+        <a class="btn btn-accent" href="#catalog">Выбрать аттракционы</a>
+        <a class="btn btn-ghost" href="#works"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>Смотреть видео</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>с 2000</b><span>года на рынке</span></div>
+        <div class="stat"><b>50+</b><span>видов аттракционов</span></div>
+        <div class="stat"><b>365</b><span>дней в году, в любую погоду</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <span class="eyebrow">О компании</span>
+      <h2 class="h2">Тимбилдинг, который запоминается</h2>
+      <p>Компания «Большие Гонки Урала» с 2000 года на высочайшем уровне организует тимбилдинг любой направленности для самых разных компаний, у нас в наличие более 50-ти различных видов аттракционов, которые подойдут как для детских, так и для взрослых праздников. В организации тимбилдинга нас никогда не пугает погода, поэтому время года не влияет на качество мероприятия или полученные эмоции от него!</p>
+      <p>Командные соревнования на надувных аттракционах – это забавные конкурсы, свежий воздух, шутки и отличное музыкальное сопровождение – на протяжении всего праздника. Наши ведущие и аниматоры зарядят Вас морем положительных эмоций и отличным настроением на весь день!</p>
+      <div class="features">
+        <div class="feature"><i>🎈</i><b>Для детей и взрослых</b></div>
+        <div class="feature"><i>❄️</i><b>Летом и зимой</b></div>
+        <div class="feature"><i>🎤</i><b>Ведущие и музыка</b></div>
+      </div>
+    </div>
+    <div class="about-pics">
+      <img loading="lazy" alt="Тимбилдинг: гигантские сосиски" data-photo="p17">
+      <img loading="lazy" alt="Тимбилдинг зимой" data-photo="p09">
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="offers">
+  <div class="offers">
+    <span class="eyebrow">Специальные предложения</span>
+    <h2 class="h2">Чем больше — тем выгоднее</h2>
+    <p class="lead">Скидка считается автоматически, когда вы собираете подборку аттракционов на сайте.</p>
+    <div class="offer-grid">
+      <div class="offer"><small>Скидка</small><b>10%</b>При заказе от 10 аттракционов</div>
+      <div class="offer"><small>Скидка</small><b>15%</b>При заказе от 15 аттракционов</div>
+      <div class="offer"><small>Скидка</small><b>20%</b>При заказе от 20 аттракционов</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalog">
+  <div class="wrap">
+    <span class="eyebrow">Аттракционы</span>
+    <h2 class="h2">Все аттракционы</h2>
+    <p class="lead">На этой странице представлены надувные аттракционы для тимбилдинга (ненадувные представлены тоже:), которыми мы располагаем на сегодняшний день. Их количество будет постоянно увеличиваться, ведь мы стараемся предлагать самые интересные и прикольные аттракционы.</p>
+    <p class="lead" style="margin-top:10px">Возьмите в аренду аттракционы для тимбилдинга, и они помогут Вам сформировать команду, выявить лидера и просто весело провести время! Множество прикольных аттракционов можно использовать в разных играх, конкурсах, эстафетах.</p>
+    <div class="tools">
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Найти аттракцион…" aria-label="Поиск аттракциона"></label>
+      <button class="chip on" data-sort="def">По умолчанию</button>
+      <button class="chip" data-sort="asc">Дешевле</button>
+      <button class="chip" data-sort="desc">Дороже</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="gal-more"><button class="btn btn-outline" id="gridMore" onclick="gridAll=true;renderGrid()">Показать все аттракционы</button></div>
+  </div>
+</section>
+
+<section class="section" id="prices" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Прайс-лист</span>
+    <h2 class="h2">Общий прайс-лист</h2>
+    <p class="lead">Нажмите на название, чтобы посмотреть фото и описание. Нажмите на заголовок столбца, чтобы отсортировать.</p>
+    <div class="pt-wrap">
+      <table>
+        <thead><tr><th data-k="n">Аттракцион</th><th class="hide-sm" data-k="u">Единица</th><th class="r" data-k="p">Цена</th></tr></thead>
+        <tbody id="ptable"></tbody>
+      </table>
+      <button class="pt-more" id="ptMore" onclick="ptAll=true;renderTable()">Показать весь прайс-лист</button>
+      <div class="pt-note">Скидки: от 10 аттракционов — 10%, от 15 — 15%, от 20 — 20%. Стоимость ведущего и музыкального сопровождения — по запросу.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section works" id="works">
+  <div class="wrap">
+    <span class="eyebrow">Наши примеры работ</span>
+    <h2 class="h2">Как проходят наши мероприятия</h2>
+    <p class="lead">Реальные видео с наших тимбилдингов. Нажмите на любое, чтобы посмотреть со звуком.</p>
+    <div class="w-filter" id="wFilter"></div>
+    <div class="works-grid" id="works-grid"></div>
+    <div class="gal-more"><button class="btn btn-outline" id="worksMore" onclick="worksMore()">Показать ещё видео</button></div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="wrap">
+    <span class="eyebrow">Фотогалерея</span>
+    <h2 class="h2">Как это выглядит вживую</h2>
+    <div class="gal" id="gal"></div>
+    <div class="gal-more"><button class="btn btn-outline" id="galMore" onclick="galMore()">Показать ещё</button></div>
+  </div>
+</section>
+
+<section class="section" id="clients" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Нам доверяют</span>
+    <h2 class="h2">Наши клиенты</h2>
+    <div class="clients" id="clientsGrid"></div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <span class="eyebrow">Контакты</span>
+    <h2 class="h2">Свяжитесь с нами</h2>
+    <p class="lead">Если у Вас возникли какие-либо вопросы, Вы можете позвонить нам или написать в MAX, Telegram или на почту.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="c-row"><small>Телефон</small><a href="tel:+79126080112">+7 912 608-01-12</a></div>
+        <div class="c-row"><small>Телефон</small><a href="tel:+79024092011">+7 902 409-20-11</a></div>
+        <div class="c-row"><small>MAX</small><a href="https://max.ru/u/f9LHodD0cOLS2gYkH8U6w0tC4WDdxBLOMem2HwJVyh3DFEeLkC_2qHB4Olc" target="_blank" rel="noopener">Написать в MAX</a></div>
+        <div class="c-row"><small>Telegram</small><a href="https://t.me/eventekb24" target="_blank" rel="noopener">@eventekb24</a></div>
+        <div class="c-row"><small>Электронная почта</small><a href="mailto:leon.del@mail.ru">leon.del@mail.ru</a></div>
+        <div class="c-row"><small>Инстаграм</small><a href="https://instagram.com/bolshiegonkiurala_ekb" target="_blank" rel="noopener">@bolshiegonkiurala_ekb</a></div>
+        <div class="c-row"><small>Адрес</small><div>г. Екатеринбург, ул. Машиностроителей, д. 19, оф. 102</div></div>
+        <div class="c-actions">
+          <a class="btn btn-max" href="https://max.ru/u/f9LHodD0cOLS2gYkH8U6w0tC4WDdxBLOMem2HwJVyh3DFEeLkC_2qHB4Olc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>Написать в MAX</a>
+          <a class="btn btn-tg" href="https://t.me/eventekb24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>Telegram</a>
+          <a class="btn btn-accent" href="tel:+79126080112">Позвонить</a>
+        </div>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Карта: Екатеринбург, ул. Машиностроителей, 19" src="https://yandex.ru/map-widget/v1/?text=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D1%83%D0%BB.%20%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9%2C%2019&amp;z=16"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© Большие гонки Урала · г. Екатеринбург, ул. Машиностроителей, дом 19, офис 102</div>
+    <div><a href="tel:+79126080112">+7 912 608-01-12</a> · <a href="tel:+79024092011">+7 902 409-20-11</a></div>
+  </div>
+</footer>
+
+<div class="bar" id="bar">
+  <div class="bar-info" id="barInfo"></div>
+  <button class="btn btn-accent" onclick="openDrawer()">Моя подборка</button>
+</div>
+
+<div class="ov" id="ovItem" onclick="if(event.target===this)closeOv(this)"><div class="modal" id="modal"></div></div>
+<div class="ov" id="ovCart" onclick="if(event.target===this)closeOv(this)"><div class="drawer" id="drawer"></div></div>
+<div class="lb" id="lb">
+  <div class="lb-top"><span id="lbCount"></span><span id="lbCap"></span><button class="x" onclick="closeLb()" aria-label="Закрыть">×</button></div>
+  <div id="lbStage"></div>
+  <button class="arrow l" onclick="lbStep(-1)" aria-label="Назад">‹</button>
+  <button class="arrow r" onclick="lbStep(1)" aria-label="Вперёд">›</button>
+</div>
+
+<script>window.CONTACTS={max:"https://max.ru/u/f9LHodD0cOLS2gYkH8U6w0tC4WDdxBLOMem2HwJVyh3DFEeLkC_2qHB4Olc",tg:"https://t.me/eventekb24"};window.HERO_SLIDES=["p13", "p02", "p05", "p21", "p03", "p23"];</script>
+<script src="assets/videos.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
